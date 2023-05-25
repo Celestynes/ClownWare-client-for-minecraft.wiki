@@ -1,19 +1,19 @@
 ClownWare client CHANGELOG:
 
 The client has been updated: 24.05.2023
-[/] Killaura for teslacraft or hypixel
+[/] Killaura for teslacraft or hypixel (Fixed)
 
 [/] Updated AntiBan for teslacraft
 
 [/] Updated AutoTntRun for teslacraft
 
-[+] Velocity for teslacraft
+[+] Velocity for teslacraft (Fixed)
 
-[+] NoSlow for teslacraft
+[+] NoSlow for teslacraft (Fixed)
 
-[/] Fly minijump for teslacraft (mode: minijumpTesla, SuperLags)
+[/] Fly minijump for teslacraft (mode: minijumpTesla, SuperLags) (Fixed)
 
-[/] ChestsAura now it works in 30ms
+[/] ChestsAura now it works in 30ms (Fixed)
 
 [/] Optimizer for minecraft
 
